@@ -1,0 +1,6 @@
+{
+  "name": "DIOR — The Art of Dreaming",
+  "description": "An independent luxury editorial concept exploring the worlds of fashion, fragrance, beauty, savoir-faire, and the heritage of the House of Dior.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
